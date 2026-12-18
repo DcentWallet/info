@@ -846,6 +846,44 @@
             "type": "dapp",
             "device": "ble_dongle",
             "externalWindow": false
+        },
+        {
+            "name": "bitpont",
+            "title": {
+                "en": "Bitpont",
+                "ko": "Bitpont",
+                "ja": "Bitpont",
+                "es": "Bitpont",
+                "pt-BR": "Bitpont"
+            },
+            "description": {
+                "en": "Compare swap quotes on Ethereum and review fees and the minimum amount you will receive before signing.",
+                "ko": "이더리움에서 토큰 교환 견적을 비교하고 서명 전에 수수료와 최소 수령액을 확인하세요.",
+                "ja": "Ethereumでトークンの交換レートを比較し、署名前に手数料と最低受取額を確認できます。",
+                "es": "Compara cotizaciones de intercambio en Ethereum y revisa las comisiones y el importe mínimo que recibirás antes de firmar.",
+                "pt-BR": "Compare cotações de troca na Ethereum e confira as taxas e o valor mínimo a receber antes de assinar."
+            },
+            "link": "https://www.bitpont.com/swap/ethereum/",
+            "kind": [
+                "eth"
+            ],
+            "network": [
+                {
+                    "id": "ethereum-mainnet",
+                    "name": {
+                        "en": "Ethereum",
+                        "ko": "이더리움",
+                        "ja": "Ethereum",
+                        "es": "Ethereum",
+                        "pt-BR": "Ethereum"
+                    }
+                }
+            ],
+            "category": [],
+            "iconPath": "icon_bitpont.png",
+            "type": "dapp",
+            "device": "ble_dongle",
+            "externalWindow": false
         }
     ]
 }
